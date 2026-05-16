@@ -1,0 +1,46 @@
+QUICK START GUIDE - i-Watch GitHub Deployment
+==============================================
+
+1. CREATE GITHUB ACCOUNT
+   Visit: https://github.com/signup
+
+2. INSTALL GIT
+   Download: https://git-scm.com/downloads
+
+3. OPEN TERMINAL/COMMAND PROMPT
+   - Windows: Press Win+R, type "cmd", press Enter
+   - Mac: Press Cmd+Space, type "terminal", press Enter
+   - Linux: Press Ctrl+Alt+T
+
+4. NAVIGATE TO PROJECT FOLDER
+   cd /path/to/i-watch-research
+
+5. INITIALIZE GIT
+   git init
+   git add .
+   git commit -m "Initial commit: i-Watch research portal"
+
+6. CREATE REPOSITORY ON GITHUB
+   - Go to github.com
+   - Click "+" → "New repository"
+   - Name: "i-watch-research"
+   - Make it Public
+   - Don't initialize with anything
+   - Click "Create repository"
+
+7. CONNECT AND PUSH
+   git remote add origin https://github.com/YOUR_USERNAME/i-watch-research.git
+   git branch -M main
+   git push -u origin main
+
+8. ENABLE GITHUB PAGES
+   - Go to repository Settings
+   - Click "Pages" in sidebar
+   - Source: Deploy from branch "main"
+   - Folder: / (root)
+   - Click Save
+
+9. VISIT YOUR SITE
+   https://YOUR_USERNAME.github.io/i-watch-research/
+
+For detailed instructions, see GITHUB_DEPLOYMENT_GUIDE.md

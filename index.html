@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>i-Watch — modular research platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@200;300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- canvas background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- header -->
+  <header>
+    <a href="/" class="logo-link" style="display: flex; align-items: center; text-decoration: none;">
+      <img src="images/logo.png" alt="i-Watch - Light · Material · Spectra" class="header-logo" style="height: 60px; width: auto; cursor: pointer;"/>
+    </a>
+    <div class="header-right">
+      <div class="live-chip"><div class="live-dot"></div>LIVE PORTAL</div>
+      <div class="ver-chip">v1.0 · 2026</div>
+    </div>
+  </header>
+
+  <!-- layout (sidebar + content) -->
+  <div class="layout">
+    <!-- sidebar -->
+    <nav class="sidebar">
+      <div class="sb-section-label">Research Funding</div>
+      <button class="tab-btn t-teal active" data-panel="local">
+        <div class="tab-icon-wrap">🏛️</div>
+        <div class="tab-text">
+          <span class="tab-title">Local Funding</span>
+          <span class="tab-meta">NATIONAL · GRANTS</span>
+        </div>
+      </button>
+      <button class="tab-btn t-blue" data-panel="foreign">
+        <div class="tab-icon-wrap">🌐</div>
+        <div class="tab-text">
+          <span class="tab-title">Foreign Funding</span>
+          <span class="tab-meta">INTERNATIONAL · BILATERAL</span>
+        </div>
+      </button>
+      <div class="sb-divider"></div>
+      <div class="sb-section-label">Spectroscopy</div>
+      <button class="tab-btn t-amber" data-panel="applications">
+        <div class="tab-icon-wrap">🔬</div>
+        <div class="tab-text">
+          <span class="tab-title">Applications</span>
+          <span class="tab-meta">DOMAINS · FIELDS</span>
+        </div>
+      </button>
+      <button class="tab-btn t-violet" data-panel="spectrometers">
+        <div class="tab-icon-wrap">⚙️</div>
+        <div class="tab-text">
+          <span class="tab-title">Spectrometer Design</span>
+          <span class="tab-meta">OPTICS · DETECTORS</span>
+        </div>
+      </button>
+    </nav>
+
+    <!-- main content -->
+    <main class="content">
+      <!-- local funding panel -->
+      <div class="panel active" id="panel-local">
+        <div class="panel-hero ph-teal">
+          <div class="ph-eyebrow teal">Funding Intelligence · Category 01</div>
+          <h2>Local Funding<br/>Sources</h2>
+          <p class="hero-desc">National and institutional grant schemes supporting fundamental research, applied instrumentation, and technology transfer within the country.</p>
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="hs-val" style="color:var(--teal)">4</span><span class="hs-label">ACTIVE SCHEMES</span></div>
+            <div class="hero-stat"><span class="hs-val" style="color:var(--teal)">R5M+</span><span class="hs-label">MAX AWARD</span></div>
+            <div class="hero-stat"><span class="hs-val" style="color:var(--teal)">3</span><span class="hs-label">OPEN NOW</span></div>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="sec-head"><h3>Grant Opportunities</h3><div class="sec-line"></div></div>
+          <div class="cards-grid">
+            <div class="g-card c-teal"><div class="c-accent"></div><div class="card-icon-box">🏛️</div><h4>National Research Foundation</h4><p>Competitive grants for fundamental and strategic research. Thuthuka Fund and Emerging Researchers programmes directly relevant to sensing and instrumentation.</p></div>
+            <div class="g-card c-teal"><div class="c-accent"></div><div class="card-icon-box">🔭</div><h4>Technology Innovation Agency</h4><p>Bridges academia and commercial development. Supports proof-of-concept work in embedded sensing, optical instruments, and spectral analysis systems.</p></div>
+            <div class="g-card c-teal"><div class="c-accent"></div><div class="card-icon-box">🎓</div><h4>University Research Fund</h4><p>Internal seed grants for equipment acquisition, postgraduate bursaries, and early-stage exploratory research in engineering and applied sciences.</p></div>
+            <div class="g-card c-teal"><div class="c-accent"></div><div class="card-icon-box">🏭</div><h4>DSI Instruments Fund</h4><p>Department of Science &amp; Innovation grants for indigenous instrument development including spectral sensors aligned with national priority areas.</p></div>
+          </div>
+          <div class="sec-head"><h3>Funding Comparison</h3><div class="sec-line"></div></div>
+          <div class="data-table-wrap">
+            <table class="data-table"><thead><tr><th>Grant Body</th><th>Typical Award</th><th>Duration</th><th>Eligibility</th><th>Status</th></tr></thead><tbody>
+              <tr><td>NRF Thuthuka</td><td>R 200k – R 500k / p.a.</td><td>3 years</td><td>Emerging academics, SA citizens</td><td><span class="badge bd-teal">Open</span></td></tr>
+              <tr><td>TIA Technology Fund</td><td>R 500k – R 2M</td><td>18–24 months</td><td>SA institutions + industry partner</td><td><span class="badge bd-amber">Rolling</span></td></tr>
+              <tr><td>URF Seed Grant</td><td>R 20k – R 80k</td><td>12 months</td><td>All staff — parent institution</td><td><span class="badge bd-teal">Open</span></td></tr>
+              <tr><td>DSI Instruments Fund</td><td>R 1M – R 5M</td><td>5 years</td><td>Consortia, national priority alignment</td><td><span class="badge bd-red">Closed — 2026</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="callout co-teal"><div class="callout-icon">💡</div><div class="callout-body"><strong>Proposal strategy</strong><p>Most local funders require a clearly articulated Technology Readiness Level (TRL) and a pathway to commercialisation or national capability development. Framing spectroscopy work within a broader embedded sensing ecosystem narrative — especially with ML-on-edge components — significantly strengthens proposals.</p></div></div>
+        </div>
+      </div>
+
+      <!-- foreign funding panel -->
+      <div class="panel" id="panel-foreign">
+        <div class="panel-hero ph-blue">
+          <div class="ph-eyebrow blue">Funding Intelligence · Category 02</div>
+          <h2>Foreign &amp; International<br/>Funding</h2>
+          <p class="hero-desc">Bilateral, multilateral, and agency-based funding for collaborative research between African institutions and global partners. High-leverage for equipment and capacity building.</p>
+          <div class="hero-stats"><div class="hero-stat"><span class="hs-val" style="color:var(--blue)">6</span><span class="hs-label">KEY BODIES</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--blue)">€2M</span><span class="hs-label">MAX AWARD</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--blue)">5</span><span class="hs-label">CONTINENTS</span></div></div>
+        </div>
+        <div class="panel-body">
+          <div class="sec-head"><h3>International Agencies</h3><div class="sec-line"></div></div>
+          <div class="cards-grid">
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">🇪🇺</div><h4>Horizon Europe (EU)</h4><p>Dedicated calls for photonics, sensing, and health analytics under Cluster 4. Requires EU consortium lead with eligible African partner institution.</p></div>
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">🇺🇸</div><h4>NSF &amp; NIH (USA)</h4><p>International collaboration supplements and PEER grants via USAID. Strong fit for analytical chemistry, forensic hydrocarbon, and biomedical sensing.</p></div>
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">🌍</div><h4>Royal Society — Newton Fund</h4><p>UK–SA bilateral grants covering researcher mobility, joint workshops, and equipment partnerships including PhD student exchanges.</p></div>
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">🇩🇪</div><h4>DAAD &amp; DFG — Germany</h4><p>Academic exchange fellowships and research grants for climate, environment, and advanced materials including optical and chemical sensors.</p></div>
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">⚛️</div><h4>IAEA Technical Cooperation</h4><p>TC projects covering radiation spectrometry, nuclear-adjacent sensing, and isotope analytics — with substantial equipment donation components.</p></div>
+            <div class="g-card c-blue"><div class="c-accent"></div><div class="card-icon-box">🌏</div><h4>ICTP &amp; UNESCO Science</h4><p>Trieste-based research fellowships and lab instruments for physicists and engineers from developing nations, including applied optics.</p></div>
+          </div>
+          <div class="sec-head"><h3>Programme Overview</h3><div class="sec-line"></div></div>
+          <div class="data-table-wrap"><table class="data-table"><thead><tr><th>Programme</th><th>Focus Area</th><th>Typical Budget</th><th>Grant Type</th></tr></thead><tbody>
+            <tr><td>Horizon Europe MSCA</td><td>Photonics, sensing, mobility</td><td>€200k – €2M</td><td><span class="badge bd-blue">Fellowship / Project</span></td></tr>
+            <tr><td>NSF PEER</td><td>Science for development</td><td>$200k – $500k</td><td><span class="badge bd-blue">Collaborative</span></td></tr>
+            <tr><td>Newton Fund</td><td>Bilateral SA–UK research</td><td>£30k – £300k</td><td><span class="badge bd-teal">Mobility + Equipment</span></td></tr>
+            <tr><td>DAAD Exchange</td><td>Post-doctoral research stays</td><td>€15k – €60k</td><td><span class="badge bd-blue">Fellowship</span></td></tr>
+            <tr><td>IAEA TC</td><td>Nuclear-adjacent sensing</td><td>Equipment + Training</td><td><span class="badge bd-amber">In-Kind + Cash</span></td></tr>
+          </tbody></table></div>
+          <div class="callout co-blue"><div class="callout-icon">🌐</div><div class="callout-body"><strong>Key consideration for international proposals</strong><p>International funders increasingly require open-access publication commitments, data management plans, and evidence of in-country research capacity strengthening. Budget a data infrastructure component — and explicitly articulate embedded ML/edge analytics capability as a technology transfer asset.</p></div></div>
+        </div>
+      </div>
+
+      <!-- applications panel -->
+      <div class="panel" id="panel-applications">
+        <div class="panel-hero ph-amber">
+          <div class="ph-eyebrow amber">Spectroscopy · Domain Overview</div>
+          <h2>Applications of<br/>Spectroscopy</h2>
+          <p class="hero-desc">From raw material identification to forensic evidence analysis — optical spectral techniques deliver measurable impact across an extraordinary range of fields and industries.</p>
+          <div class="hero-stats"><div class="hero-stat"><span class="hs-val" style="color:var(--amber)">8</span><span class="hs-label">DOMAINS</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--amber)">200nm</span><span class="hs-label">UV RANGE START</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--amber)">25µm</span><span class="hs-label">MIR RANGE END</span></div></div>
+        </div>
+        <div class="panel-body">
+          <div class="sec-head"><h3>Electromagnetic Spectrum Coverage</h3><div class="sec-line"></div></div>
+          <div class="spectrum-visual">
+            <div class="spectrum-bar-container">
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#6a00c8 0%,#9400d3 100%)"></div><span>UV</span></div>
+              <div class="spec-seg"><div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#4b00ff 0%,#0050ff 100%)"></div><span>VIO</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#0080ff 0%,#00c8ff 100%)"></div><span>BLU</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#00d060 0%,#80ff00 100%)"></div><span>GRN</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#e0e000 0%,#ffd000 100%)"></div><span>YEL</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#ff8000 0%,#ff3000 100%)"></div><span>RED</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#a00000 0%,#600000 100%)"></div><span>NIR</span></div>
+              <div class="spec-seg"><div class="seg-fill" style="background:linear-gradient(180deg,#350010 0%,#1a0008 100%)"></div><span>MIR</span></div>
+            </div>
+            <div class="spectrum-footer"><span>100 nm</span><span>↔ &nbsp;UV &nbsp;·&nbsp; VIS &nbsp;·&nbsp; NIR &nbsp;·&nbsp; SWIR &nbsp;·&nbsp; MIR &nbsp;·&nbsp; LWIR</span><span>25 µm</span></div>
+          </div>
+          <div class="sec-head"><h3>Application Domains</h3><div class="sec-line"></div></div>
+          <div class="cards-grid">
+            <div class="g-card c-amber"><div class="c-accent"></div><div class="card-icon-box">🛢️</div><h4>Petrochemicals</h4><p>Real-time hydrocarbon classification, octane rating, and impurity detection in fuels via NIR and Raman techniques.</p></div>
+            <div class="g-card c-amber"><div class="c-accent"></div><div class="card-icon-box">💊</div><h4>Pharmaceuticals</h4><p>Raw material verification, polymorph identification, and tablet uniformity testing using PAT (Process Analytical Technology).</p></div>
+            <div class="g-card c-amber"><div class="c-accent"></div><div class="card-icon-box">🍎</div><h4>Food &amp; Agriculture</h4><p>Non-destructive ripeness testing, moisture content analysis, and detection of contaminants or adulterants in oils and powders.</p></div>
+            <div class="g-card c-amber"><div class="c-accent"></div><div class="card-icon-box">⚖️</div><h4>Forensics</h4><p>In-situ identification of controlled substances, explosive residues, and paint/ink analysis at crime scenes.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- spectrometer design panel -->
+      <div class="panel" id="panel-spectrometers">
+        <div class="panel-hero ph-violet">
+          <div class="ph-eyebrow violet">Engineering · Instrumentation</div>
+          <h2>Spectrometer<br/>Design</h2>
+          <p class="hero-desc">The architecture of light: exploring the optical and electronic components required to build high-performance spectral sensing systems.</p>
+          <div class="hero-stats"><div class="hero-stat"><span class="hs-val" style="color:var(--violet)">6</span><span class="hs-label">ARCHITECTURES</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--violet)">SNR 10³</span><span class="hs-label">MIN TARGET</span></div><div class="hero-stat"><span class="hs-val" style="color:var(--violet)">MEMS</span><span class="hs-label">NEXT-GEN</span></div></div>
+        </div>
+        <div class="panel-body">
+          <div class="sec-head"><h3>System Architecture</h3><div class="sec-line"></div></div>
+          <div class="arch-flow">
+            <div class="arch-node"><div class="an-icon">☀️</div><div class="an-label">Source</div><div class="an-sub">LED · Laser · Halogen</div></div><div class="arch-arrow">→</div>
+            <div class="arch-node"><div class="an-icon">🧪</div><div class="an-label">Sample</div><div class="an-sub">Cuvette · Probe · Flow</div></div><div class="arch-arrow">→</div>
+            <div class="arch-node"><div class="an-icon">📐</div><div class="an-label">Optics</div><div class="an-sub">Grating · Slit · Lens</div></div><div class="arch-arrow">→</div>
+            <div class="arch-node"><div class="an-icon">📷</div><div class="an-label">Detector</div><div class="an-sub">CCD · InGaAs · MCT</div></div><div class="arch-arrow">→</div>
+            <div class="arch-node"><div class="an-icon">🧠</div><div class="an-label">Processing</div><div class="an-sub">MCU · FPGA · ML</div></div>
+          </div>
+          <div class="sec-head"><h3>Optical Architectures</h3><div class="sec-line"></div></div>
+          <div class="cards-grid">
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">🔦</div><h4>Czerny-Turner Grating</h4><p>Classic scanning or fixed-grating layout. High resolution, low stray light. Common in lab-grade UV-VIS. Compact OEM versions available.</p></div>
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">🌀</div><h4>Fourier Transform (FTIR)</h4><p>Michelson interferometer with Fourier inversion. Superior SNR in MIR. Felgett &amp; Jacquinot multiplexing advantages. Dominant in hydrocarbon analytics.</p></div>
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">💡</div><h4>Fabry-Pérot / Etalon</h4><p>Narrow-band tunable filters via cavity spacing. Compact and MEMS-compatible. Emerging in embedded and wearable spectral sensing platforms.</p></div>
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">📡</div><h4>Hadamard &amp; Coded Aperture</h4><p>Multiplexing via patterned masks. Suited for low-light and detector-noise-limited regimes. No moving parts — high reliability for field use.</p></div>
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">🔲</div><h4>Linear Variable Filter</h4><p>Spatially varying bandpass over detector array. Ultra-compact; ideal for embedded NIR nodes. Trades spectral resolution for extreme miniaturisation.</p></div>
+            <div class="g-card c-violet"><div class="c-accent"></div><div class="card-icon-box">🔩</div><h4>MEMS Micro-spectrometer</h4><p>Silicon-fabricated gratings and mirrors on-chip. Mass-producible, battery-operable. SCiO and Nano-Lambda represent commercial implementations.</p></div>
+          </div>
+          <div class="sec-head"><h3>Key Performance Parameters</h3><div class="sec-line"></div></div>
+          <div class="param-list">
+            <div class="param-item"><div class="param-header"><span class="param-name">Spectral Resolution (FWHM)</span><span class="param-val">0.1 – 10 nm</span></div><div class="param-bar"><div class="param-fill" style="width:88%;background:linear-gradient(90deg,var(--violet),var(--blue))"></div></div></div>
+            <div class="param-item"><div class="param-header"><span class="param-name">Signal-to-Noise Ratio</span><span class="param-val">1,000 : 1 → 50,000 : 1</span></div><div class="param-bar"><div class="param-fill" style="width:74%;background:linear-gradient(90deg,var(--blue),var(--teal))"></div></div></div>
+            <div class="param-item"><div class="param-header"><span class="param-name">Stray Light Rejection</span><span class="param-val">&lt; 0.05% – 1%</span></div><div class="param-bar"><div class="param-fill" style="width:92%;background:linear-gradient(90deg,var(--teal),var(--amber))"></div></div></div>
+            <div class="param-item"><div class="param-header"><span class="param-name">Dynamic Range</span><span class="param-val">10⁴ – 10⁶</span></div><div class="param-bar"><div class="param-fill" style="width:80%;background:linear-gradient(90deg,var(--amber),var(--red))"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-brand">i-Watch</div>
+    <p>SENSING &nbsp;·&nbsp; INSTRUMENTATION &nbsp;·&nbsp; SPECTROSCOPY RESEARCH PORTAL</p>
+    <p>TEST BUILD &nbsp;·&nbsp; FEB 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
